@@ -7,7 +7,7 @@
   </head>
   <body>
     <h1>Privacy Policy</h1>
-    <p>Last updated: October 12, 2026</p>
+    <p>Last updated: December 22, 2026</p>
 
     <h2>1. Overview</h2>
     <p>SnapOrder ("we", "our", "the App") respects your privacy. This policy explains what information we collect, how we use it, and your choices. SnapOrder is local-first: your orders are stored on your device, and only the data described below ever leaves it.</p>
@@ -19,13 +19,14 @@
     <p>SnapOrder does not require you to create an account or give us personal information such as your name or email to use the App.</p>
 
     <h2>4. AI Order Extraction</h2>
-    <p>When you ask the App to fill in an order with AI – from a screenshot or photo, text you paste or type, or a dictated order – that content (images, or the text) and your device's current date are sent to our processing endpoint (hosted on Cloudflare) and on to our AI provider, OpenAI, which returns the order details. We use this content only to produce that result and do not store it on our servers. OpenAI does not use it to train its models and may keep it for up to 30 days for abuse monitoring, as described in its API data policy. Our endpoint uses your IP address briefly to limit request rates. You can always enter orders manually instead.</p>
+    <p>When you ask the App to fill in an order with AI – from a screenshot or photo, text you paste or type, or a dictated order – that content (images, or the text) and your device's current date are sent to our processing endpoint (hosted on Cloudflare) and on to our AI provider, OpenAI, which returns the order details. When you ask AI to change an order – a saved one, or one you are filling in – or share a screenshot to a saved order, the App also sends what that order holds now: the items with quantities, prices and marks, the total, the amount paid, the status and the names of your statuses, the due date and where the order came from. We don't add the customer's name, the delivery address or your notes; what you type or send yourself is read as it is. We use this content only to produce that result and do not store it on our servers. OpenAI does not use it to train its models and may keep it for up to 30 days for abuse monitoring, as described in its API data policy. Our endpoint uses your IP address briefly to limit request rates. You can always enter orders manually instead.</p>
 
     <h2>5. Dictation</h2>
-    <p>Dictated orders are turned into text by Apple's speech recognition on your device. The audio never leaves your iPhone; only the resulting text is sent for AI extraction as described above, and only when you tap Create order.</p>
+    <p>Dictated orders are turned into text by Apple's speech recognition on your device. The audio never leaves your iPhone. The text appears in the field, and it is sent to AI as described above only when you tap Send.</p>
 
-    <h2>6. Clipboard and Sharing</h2>
-    <p>When you open the add-order sheet, the App checks whether your clipboard holds an image, a link or text, without reading what it is. It reads the clipboard's contents only when you choose "Paste from clipboard" or "Paste copied text". Screenshots you share to SnapOrder from other apps are saved on your device and processed as described in section 4.</p>
+    <h2>6. Clipboard, Screenshots and Sharing</h2>
+    <p>The App notices that something new was copied while you were in another app, without reading what it is, and offers a Paste button. It reads the clipboard only when you tap Paste. If you allow full access to Photos, the App looks on your device for a screenshot taken in the last few minutes and shows it in a new order; it is sent to AI only if you tap it. Screenshots you share to SnapOrder from other apps are saved on your device and processed as described in section 4.</p>
+    <p>Messages to your customers are written on your device from the order. They leave it only when you share or copy them, to the app you choose; we don't receive them.</p>
 
     <h2>7. Reminders</h2>
     <p>Reminders are local notifications scheduled on your device from your own orders: automatic ones (due dates, unpaid and stuck orders), your own custom reminders on an order, and – during a free trial – a reminder before the trial ends. No reminder content is sent to us.</p>
@@ -33,7 +34,7 @@
     <h2>8. Analytics and Crash Reporting</h2>
     <p>We use Amplitude for usage analytics and Sentry for crash reporting, to understand how the App is used and to fix problems.</p>
     <ul>
-      <li><strong>Amplitude</strong> receives usage events (for example "order created" or "app opened") with device details such as model, iOS version, app version and app language. Amplitude derives an approximate location (country and city) from your IP address. When you create an order, the event includes the product name and price you entered; customer names, addresses, phone numbers and notes are never included.</li>
+      <li><strong>Amplitude</strong> receives usage events (for example "order created" or "app opened") with device details such as model, iOS version, app version and app language. Amplitude derives an approximate location (country and city) from your IP address. When you create an order, the event includes the product name and price you entered; customer names, addresses, phone numbers and notes are never included. If you set up your own order statuses, their names are included too.</li>
       <li><strong>Session Replay</strong> (part of Amplitude) records anonymous in-app interactions such as taps, scrolls and screen changes. Order details, customer data and screenshots are masked on your device before anything is recorded. You can turn this off at any time in Profile → Settings → Privacy → "Share usage recordings".</li>
       <li><strong>Sentry</strong> receives crash reports and error details with device metadata, so we can fix bugs.</li>
     </ul>
@@ -55,7 +56,7 @@
     <h2>12. Device Permissions</h2>
     <p>The App asks for permissions only when you use a feature that needs them, and each one is optional:</p>
     <ul>
-      <li><strong>Photos</strong> – to pick screenshots or photos for an order.</li>
+      <li><strong>Photos</strong> – to show your latest screenshot in a new order. Picking photos yourself works without it.</li>
       <li><strong>Camera</strong> – to photograph an order.</li>
       <li><strong>Microphone and Speech Recognition</strong> – to dictate an order on your device.</li>
       <li><strong>Notifications</strong> – to show order reminders.</li>
